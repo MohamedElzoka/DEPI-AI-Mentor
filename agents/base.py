@@ -19,7 +19,11 @@ class BaseAgent:
 
     def __init__(self, name: str):
         self.name = name
-        self.client = OpenAI(api_key=settings.OPENAI_API_KEY)
+        client_kwargs = {"api_key": settings.OPENAI_API_KEY}
+        if settings.LLM_BASE_URL:
+            # Any OpenAI-compatible endpoint (Groq, Together, vLLM, ...).
+            client_kwargs["base_url"] = settings.LLM_BASE_URL
+        self.client = OpenAI(**client_kwargs)
         self.model = settings.LLM_MODEL
 
     def _call_llm(
