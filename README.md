@@ -483,3 +483,29 @@ This project is highly suitable as a portfolio project for roles such as:
 * Machine Learning Engineer
 
 ---
+
+## Running against a hosted model
+
+Retrieval and generation both run without an OpenAI key:
+
+```bash
+export OPENAI_API_KEY=<key for the endpoint>
+export LLM_BASE_URL=https://api.groq.com/openai/v1
+export LLM_MODEL=openai/gpt-oss-120b
+export EMBEDDING_BACKEND=local
+```
+
+`LLM_BASE_URL` points the agents at any OpenAI-compatible endpoint; the example above is Groq. Groq has no embeddings endpoint, so `EMBEDDING_BACKEND=local` embeds the knowledge base with `sentence-transformers/all-MiniLM-L6-v2` on the machine instead of OpenAI. The agents themselves are unchanged. Build the store once with `python scripts/build_rag.py`.
+
+## Measured on 20 student questions
+
+`data/eval/questions.json` holds 20 student questions, four each on Python, Pandas, SQL, statistics and Power BI. `scripts/eval_qa.py` asks each one through the project's own retriever (same knowledge base, chunking, embeddings and ChromaDB store the Content agent uses) and the project's own LLM client, with the five retrieved chunks as the only context, and records the answer and the chunks it retrieved.
+
+```bash
+python scripts/build_rag.py
+python scripts/eval_qa.py --questions data/eval/questions.json --out data/eval/results.json
+```
+
+Result: 15 of 20 answers were fully supported by the retrieved chunk. 5 more were supported on the main point but added correct detail the knowledge base does not state (`*args`/`**kwargs`, `df.isna()`, `ffill`, `subset`/`keep`, the 1.5*IQR rule, `agg()` and the `how` values). No answer contradicted its source, and none answered with no source behind it.
+
+Each answer was read against its retrieved chunks by hand; the verdicts and reasons are in `data/eval/results_judged.json`.
