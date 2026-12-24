@@ -14,6 +14,18 @@ class Settings:
     LLM_MODEL: str = os.getenv("LLM_MODEL", "gpt-4o")
     EMBEDDING_MODEL: str = os.getenv("EMBEDDING_MODEL", "text-embedding-3-small")
 
+    # Any OpenAI-compatible endpoint, e.g. Groq: https://api.groq.com/openai/v1
+    # Leave empty to talk to OpenAI directly.
+    LLM_BASE_URL: str = os.getenv("LLM_BASE_URL", "")
+
+    # Retrieval embeddings. "openai" uses OpenAIEmbeddings; "local" runs a
+    # sentence-transformers model on this machine. Groq has no embeddings
+    # endpoint, so a Groq deployment uses "local".
+    EMBEDDING_BACKEND: str = os.getenv("EMBEDDING_BACKEND", "openai")
+    LOCAL_EMBEDDING_MODEL: str = os.getenv(
+        "LOCAL_EMBEDDING_MODEL", "sentence-transformers/all-MiniLM-L6-v2"
+    )
+
     # Database
     # PostgreSQL in production; SQLite by default so a fresh clone runs without
     # a database server. Override with DATABASE_URL.
