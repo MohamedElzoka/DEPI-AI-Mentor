@@ -1,0 +1,622 @@
+[
+  {
+    "id": "q01",
+    "topic": "Python",
+    "question": "How do I define a function in Python and what kinds of arguments can it take?",
+    "answer": "In Python you define a function with the\u202fdef\u202fkeyword, followed by the function name and a parenthesized list of parameters, e.g.,\u202f`def my_func(a, b=0, *args, **kwargs):`. Functions can accept **positional arguments** (required values passed in order), **keyword arguments** (named values), and **default arguments** (parameters with default values). They can also collect extra positional arguments with\u202f`*args`\u202fand extra keyword arguments with\u202f`**kwargs`. The function can return a value using the\u202f`return`\u202fstatement. Lambda functions provide a short anonymous alternative for single\u2011expression functions.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Basics\n---\nPython is a high-level, interpreted, general-purpose programming language known for its readability and simplicity. Variables in Python do not require explicit type declarations. Python supports multiple data types including integers, floats, strings, lists, tuples, dictionaries, and sets. Control flow structures include if/elif/else conditionals, for loops, while loops, and try/except blocks for error handling. Functions are defined using the def keyword and can accept positional, keyword, and default arguments. Python uses indentation to define code blocks rather than curly braces.\n\n---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules\n---\nA function in Python is defined using the def keyword followed by the function name and parameters. Functions can return values using the return statement. Lambda functions are anonymous single-expression functions defined with the lambda keyword. Python modules are files containing Python code that can be imported using the import statement. Common standard library modules include os, sys, math, datetime, json, and re. The pip package manager is used to install third-party packages from PyPI.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library\n---\nPandas is the primary Python library for data manipulation and analysis. The two main data structures are Series (one-dimensional) and DataFrame (two-dimensional tabular data). DataFrames can be created from CSV files using pd.read_csv(), from Excel files using pd.read_excel(), or from dictionaries and lists. Key operations include: selecting columns with df['column'], filtering rows with boolean indexing, grouping data with df.groupby(), merging dataframes with pd.merge() or df.join(), and reshaping with pivot_table(). The df.info() and df.describe() methods provide quick summaries of the dataset structure and statistics.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Cleaning with Pandas"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "# DEPI AI Mentor Knowledge Base\n# Digital Egypt Pioneers Initiative \u2014 Ministry of Communications and Information Technology\n# This file contains educational content used by the RAG retrieval pipeline.\n\n---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Basics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Visualization\n---\nData visualization transforms data into graphical representations to reveal patterns and insights. Matplotlib is the foundational Python plotting library; pyplot provides a MATLAB-like interface. Seaborn builds on Matplotlib and provides a higher-level interface for statistical graphics. Common chart types: line charts for trends over time, bar charts for categorical comparisons, histograms for distribution of a single variable, scatter plots for relationships between two variables, box plots for distribution and outliers, and heatmaps for correlation matrices. Plotly provides interactive charts suitable for web dashboards. Always label axes, add titles, and choose appropriate color palettes for accessibility."
+      }
+    ],
+    "verdict": "partly",
+    "verdict_note": "Adds *args/**kwargs and a sample signature; the knowledge base only says positional, keyword and default arguments.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q02",
+    "topic": "Python",
+    "question": "Which modules come with the Python standard library and how do I install third-party packages?",
+    "answer": "Common standard\u2011library modules include\u202f`os`,\u202f`sys`,\u202f`math`,\u202f`datetime`,\u202f`json`, and\u202f`re`.  \nThird\u2011party packages are installed with the pip package manager, e.g., `pip install package_name`.  \nPip downloads the package from the Python Package Index (PyPI) and adds it to your environment.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules\n---\nA function in Python is defined using the def keyword followed by the function name and parameters. Functions can return values using the return statement. Lambda functions are anonymous single-expression functions defined with the lambda keyword. Python modules are files containing Python code that can be imported using the import statement. Common standard library modules include os, sys, math, datetime, json, and re. The pip package manager is used to install third-party packages from PyPI.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Basics\n---\nPython is a high-level, interpreted, general-purpose programming language known for its readability and simplicity. Variables in Python do not require explicit type declarations. Python supports multiple data types including integers, floats, strings, lists, tuples, dictionaries, and sets. Control flow structures include if/elif/else conditionals, for loops, while loops, and try/except blocks for error handling. Functions are defined using the def keyword and can accept positional, keyword, and default arguments. Python uses indentation to define code blocks rather than curly braces.\n\n---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Visualization\n---\nData visualization transforms data into graphical representations to reveal patterns and insights. Matplotlib is the foundational Python plotting library; pyplot provides a MATLAB-like interface. Seaborn builds on Matplotlib and provides a higher-level interface for statistical graphics. Common chart types: line charts for trends over time, bar charts for categorical comparisons, histograms for distribution of a single variable, scatter plots for relationships between two variables, box plots for distribution and outliers, and heatmaps for correlation matrices. Plotly provides interactive charts suitable for web dashboards. Always label axes, add titles, and choose appropriate color palettes for accessibility."
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "# DEPI AI Mentor Knowledge Base\n# Digital Egypt Pioneers Initiative \u2014 Ministry of Communications and Information Technology\n# This file contains educational content used by the RAG retrieval pipeline.\n\n---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Basics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library\n---\nPandas is the primary Python library for data manipulation and analysis. The two main data structures are Series (one-dimensional) and DataFrame (two-dimensional tabular data). DataFrames can be created from CSV files using pd.read_csv(), from Excel files using pd.read_excel(), or from dictionaries and lists. Key operations include: selecting columns with df['column'], filtering rows with boolean indexing, grouping data with df.groupby(), merging dataframes with pd.merge() or df.join(), and reshaping with pivot_table(). The df.info() and df.describe() methods provide quick summaries of the dataset structure and statistics.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Cleaning with Pandas"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "Modules and pip/PyPI both stated in the retrieved chunk.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q03",
+    "topic": "Python",
+    "question": "What is a lambda function and how does it differ from a normal function?",
+    "answer": "A lambda function is an anonymous, single\u2011expression function created with the\u202flambda\u202fkeyword. It has no explicit name (unless you assign it to a variable) and implicitly returns the value of its expression. A normal function is defined with\u202fdef, has a name, can contain multiple statements, and uses an explicit\u202freturn\u202fto output a value. Lambda functions are best for short, simple operations, while\u202fdef\u202ffunctions are used for more complex logic.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules\n---\nA function in Python is defined using the def keyword followed by the function name and parameters. Functions can return values using the return statement. Lambda functions are anonymous single-expression functions defined with the lambda keyword. Python modules are files containing Python code that can be imported using the import statement. Common standard library modules include os, sys, math, datetime, json, and re. The pip package manager is used to install third-party packages from PyPI.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Basics\n---\nPython is a high-level, interpreted, general-purpose programming language known for its readability and simplicity. Variables in Python do not require explicit type declarations. Python supports multiple data types including integers, floats, strings, lists, tuples, dictionaries, and sets. Control flow structures include if/elif/else conditionals, for loops, while loops, and try/except blocks for error handling. Functions are defined using the def keyword and can accept positional, keyword, and default arguments. Python uses indentation to define code blocks rather than curly braces.\n\n---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Power BI Guides\nTOPIC: DAX Language\n---\nDAX (Data Analysis Expressions) is the formula language used in Power BI, Power Pivot, and Analysis Services. DAX formulas are used to create calculated columns and measures. A measure is a dynamic aggregation computed at query time; a calculated column is computed row-by-row and stored in the model. Common DAX functions: SUM(), AVERAGE(), COUNT(), COUNTROWS(), CALCULATE(), FILTER(), ALL(), RELATED(), IF(), SWITCH(), DATEADD(), TOTALYTD(). The CALCULATE function is the most powerful \u2014 it evaluates an expression in a modified filter context. Example: Sales YTD = TOTALYTD(SUM(Sales[Amount]), Dates[Date]).\n\n---\nSOURCE: Google Data Analytics Certificate\nTOPIC: Data Analysis Process"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Advanced Queries\n---\nSubqueries are nested SELECT statements used inside WHERE, FROM, or SELECT clauses. CTEs (Common Table Expressions) are defined using the WITH keyword and improve readability for complex queries. Window functions operate over a set of rows without collapsing them into groups; common window functions include ROW_NUMBER(), RANK(), DENSE_RANK(), LAG(), LEAD(), and SUM() OVER(). Indexes improve query performance on large tables by creating a data structure for faster lookup. EXPLAIN or EXPLAIN ANALYZE shows the query execution plan. Views are virtual tables defined by a stored SELECT query.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics\n---\nDescriptive statistics summarize and describe the main features of a dataset. Measures of central tendency include the mean (arithmetic average), median (middle value), and mode (most frequent value). Measures of spread include range, variance, standard deviation, and interquartile range (IQR). A normal distribution is symmetric and bell-shaped, described by its mean and standard deviation. Skewness measures the asymmetry of a distribution. Kurtosis measures the tail heaviness. The coefficient of variation expresses standard deviation as a percentage of the mean and is useful for comparing variability across different units.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Probability and Inferential Statistics"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "Anonymous single-expression lambda vs named def function is in the chunk.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q04",
+    "topic": "Python",
+    "question": "How does Python handle errors, and how are code blocks defined?",
+    "answer": "Python handles errors with\u202f`try/except`\u202fblocks, allowing you to catch and manage exceptions. Code blocks (for loops, conditionals, functions, etc.) are defined by consistent indentation rather than curly braces. This indentation determines the scope of each block.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Basics\n---\nPython is a high-level, interpreted, general-purpose programming language known for its readability and simplicity. Variables in Python do not require explicit type declarations. Python supports multiple data types including integers, floats, strings, lists, tuples, dictionaries, and sets. Control flow structures include if/elif/else conditionals, for loops, while loops, and try/except blocks for error handling. Functions are defined using the def keyword and can accept positional, keyword, and default arguments. Python uses indentation to define code blocks rather than curly braces.\n\n---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules\n---\nA function in Python is defined using the def keyword followed by the function name and parameters. Functions can return values using the return statement. Lambda functions are anonymous single-expression functions defined with the lambda keyword. Python modules are files containing Python code that can be imported using the import statement. Common standard library modules include os, sys, math, datetime, json, and re. The pip package manager is used to install third-party packages from PyPI.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "# DEPI AI Mentor Knowledge Base\n# Digital Egypt Pioneers Initiative \u2014 Ministry of Communications and Information Technology\n# This file contains educational content used by the RAG retrieval pipeline.\n\n---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Basics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI AI Engineering Track\nTOPIC: Scikit-learn and Model Evaluation\n---\nScikit-learn is the primary Python library for classical machine learning. It provides a consistent API: fit() to train a model, predict() to generate predictions, and score() to evaluate performance. Common algorithms: LinearRegression, LogisticRegression, DecisionTreeClassifier, RandomForestClassifier, KNeighborsClassifier, SVC, and KMeans for clustering. Model evaluation metrics: accuracy, precision, recall, F1-score for classification; MAE, MSE, RMSE, R-squared for regression. Cross-validation (cv=5 or cv=10) provides a more reliable estimate of generalization performance than a single train/test split. Pipelines in scikit-learn chain preprocessing steps and a model to prevent data leakage."
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nProbability is the measure of the likelihood that an event will occur, expressed as a value between 0 and 1. Conditional probability P(A|B) is the probability of A given that B has occurred. Bayes' theorem relates conditional probabilities: P(A|B) = P(B|A) * P(A) / P(B). Hypothesis testing is a statistical procedure to test a claim about a population parameter. The null hypothesis H0 represents the default assumption; the alternative hypothesis H1 is what you want to prove. The p-value is the probability of observing results at least as extreme as the observed data, assuming H0 is true. If p-value < significance level (typically 0.05), reject H0. Type I error is rejecting a true H0; Type II error is failing to reject a false H0."
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "try/except and indentation-defined blocks both stated.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q05",
+    "topic": "Pandas",
+    "question": "How do I read a CSV file or an Excel file into a DataFrame?",
+    "answer": "Import pandas and use its read functions:\n\n```python\nimport pandas as pd\ndf_csv = pd.read_csv('your_file.csv')      # CSV file\ndf_excel = pd.read_excel('your_file.xlsx') # Excel file\n```",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library\n---\nPandas is the primary Python library for data manipulation and analysis. The two main data structures are Series (one-dimensional) and DataFrame (two-dimensional tabular data). DataFrames can be created from CSV files using pd.read_csv(), from Excel files using pd.read_excel(), or from dictionaries and lists. Key operations include: selecting columns with df['column'], filtering rows with boolean indexing, grouping data with df.groupby(), merging dataframes with pd.merge() or df.join(), and reshaping with pivot_table(). The df.info() and df.describe() methods provide quick summaries of the dataset structure and statistics.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Cleaning with Pandas"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Visualization\n---\nData visualization transforms data into graphical representations to reveal patterns and insights. Matplotlib is the foundational Python plotting library; pyplot provides a MATLAB-like interface. Seaborn builds on Matplotlib and provides a higher-level interface for statistical graphics. Common chart types: line charts for trends over time, bar charts for categorical comparisons, histograms for distribution of a single variable, scatter plots for relationships between two variables, box plots for distribution and outliers, and heatmaps for correlation matrices. Plotly provides interactive charts suitable for web dashboards. Always label axes, add titles, and choose appropriate color palettes for accessibility."
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Cleaning with Pandas\n---\nData cleaning is the process of detecting and correcting corrupt, inaccurate, or missing records. Common issues include missing values (NaN), duplicate rows, inconsistent formatting, and outliers. Missing values are handled using df.isnull(), df.fillna(), or df.dropna(). Duplicates are removed with df.drop_duplicates(). Data types can be converted using df.astype(). String cleaning operations are accessible via the df['col'].str accessor. Outliers can be detected using IQR (interquartile range) or Z-score methods. Always explore the data first using df.head(), df.shape, and df.value_counts() before cleaning.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Visualization"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules\n---\nA function in Python is defined using the def keyword followed by the function name and parameters. Functions can return values using the return statement. Lambda functions are anonymous single-expression functions defined with the lambda keyword. Python modules are files containing Python code that can be imported using the import statement. Common standard library modules include os, sys, math, datetime, json, and re. The pip package manager is used to install third-party packages from PyPI.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "A data analyst collects, processes, and interprets data to support business decisions. Core skills: SQL, Excel, Python or R, data visualization tools (Power BI, Tableau), and statistical analysis. Entry-level titles include Junior Data Analyst and Business Intelligence Analyst. Mid-level progression leads to Senior Data Analyst or Analytics Manager. Specializations include marketing analytics, financial analytics, and product analytics. A strong portfolio should demonstrate end-to-end projects: data collection, cleaning, analysis, and visualization with business insights. LinkedIn profile should highlight quantifiable achievements (e.g., \"reduced reporting time by 30%\"). Certifications such as Google Data Analytics, Microsoft PL-300 (Power BI), and IBM Data Analyst are well-recognized."
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "pd.read_csv() and pd.read_excel() stated.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q06",
+    "topic": "Pandas",
+    "question": "What is the difference between a Series and a DataFrame in Pandas?",
+    "answer": "A Pandas **Series** is a one\u2011dimensional labeled array that holds data of a single type. A **DataFrame** is a two\u2011dimensional table composed of rows and columns, essentially a collection of Series that share a common index. Consequently, a Series represents a single column (or row), while a DataFrame can hold multiple columns with potentially different data types.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library\n---\nPandas is the primary Python library for data manipulation and analysis. The two main data structures are Series (one-dimensional) and DataFrame (two-dimensional tabular data). DataFrames can be created from CSV files using pd.read_csv(), from Excel files using pd.read_excel(), or from dictionaries and lists. Key operations include: selecting columns with df['column'], filtering rows with boolean indexing, grouping data with df.groupby(), merging dataframes with pd.merge() or df.join(), and reshaping with pivot_table(). The df.info() and df.describe() methods provide quick summaries of the dataset structure and statistics.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Cleaning with Pandas"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules\n---\nA function in Python is defined using the def keyword followed by the function name and parameters. Functions can return values using the return statement. Lambda functions are anonymous single-expression functions defined with the lambda keyword. Python modules are files containing Python code that can be imported using the import statement. Common standard library modules include os, sys, math, datetime, json, and re. The pip package manager is used to install third-party packages from PyPI.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Visualization\n---\nData visualization transforms data into graphical representations to reveal patterns and insights. Matplotlib is the foundational Python plotting library; pyplot provides a MATLAB-like interface. Seaborn builds on Matplotlib and provides a higher-level interface for statistical graphics. Common chart types: line charts for trends over time, bar charts for categorical comparisons, histograms for distribution of a single variable, scatter plots for relationships between two variables, box plots for distribution and outliers, and heatmaps for correlation matrices. Plotly provides interactive charts suitable for web dashboards. Always label axes, add titles, and choose appropriate color palettes for accessibility."
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Cleaning with Pandas\n---\nData cleaning is the process of detecting and correcting corrupt, inaccurate, or missing records. Common issues include missing values (NaN), duplicate rows, inconsistent formatting, and outliers. Missing values are handled using df.isnull(), df.fillna(), or df.dropna(). Duplicates are removed with df.drop_duplicates(). Data types can be converted using df.astype(). String cleaning operations are accessible via the df['col'].str accessor. Outliers can be detected using IQR (interquartile range) or Z-score methods. Always explore the data first using df.head(), df.shape, and df.value_counts() before cleaning.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Visualization"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Basics\n---\nPython is a high-level, interpreted, general-purpose programming language known for its readability and simplicity. Variables in Python do not require explicit type declarations. Python supports multiple data types including integers, floats, strings, lists, tuples, dictionaries, and sets. Control flow structures include if/elif/else conditionals, for loops, while loops, and try/except blocks for error handling. Functions are defined using the def keyword and can accept positional, keyword, and default arguments. Python uses indentation to define code blocks rather than curly braces.\n\n---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules"
+      }
+    ],
+    "verdict": "partly",
+    "verdict_note": "One- vs two-dimensional is in the chunk; \"labeled array, single type, collection of Series sharing an index\" is added detail not in it.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q07",
+    "topic": "Pandas",
+    "question": "How do I handle missing values and duplicate rows in a DataFrame?",
+    "answer": "To handle missing values, first identify them with\u202f`df.isnull()`\u202for\u202f`df.isna()`. Then either fill them (e.g.,\u202f`df.fillna(value)`\u202for\u202f`df.fillna(method='ffill')`) or remove the rows/columns containing them with\u202f`df.dropna()`. To remove duplicate rows, use\u202f`df.drop_duplicates()`\u202f(optionally specifying\u202f`subset`\u202fand\u202f`keep`\u202fparameters). It\u2019s good practice to inspect the data first with\u202f`df.head()`\u202fand\u202f`df.shape`\u202fbefore applying these operations.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Cleaning with Pandas\n---\nData cleaning is the process of detecting and correcting corrupt, inaccurate, or missing records. Common issues include missing values (NaN), duplicate rows, inconsistent formatting, and outliers. Missing values are handled using df.isnull(), df.fillna(), or df.dropna(). Duplicates are removed with df.drop_duplicates(). Data types can be converted using df.astype(). String cleaning operations are accessible via the df['col'].str accessor. Outliers can be detected using IQR (interquartile range) or Z-score methods. Always explore the data first using df.head(), df.shape, and df.value_counts() before cleaning.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Visualization"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library\n---\nPandas is the primary Python library for data manipulation and analysis. The two main data structures are Series (one-dimensional) and DataFrame (two-dimensional tabular data). DataFrames can be created from CSV files using pd.read_csv(), from Excel files using pd.read_excel(), or from dictionaries and lists. Key operations include: selecting columns with df['column'], filtering rows with boolean indexing, grouping data with df.groupby(), merging dataframes with pd.merge() or df.join(), and reshaping with pivot_table(). The df.info() and df.describe() methods provide quick summaries of the dataset structure and statistics.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Cleaning with Pandas"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Visualization\n---\nData visualization transforms data into graphical representations to reveal patterns and insights. Matplotlib is the foundational Python plotting library; pyplot provides a MATLAB-like interface. Seaborn builds on Matplotlib and provides a higher-level interface for statistical graphics. Common chart types: line charts for trends over time, bar charts for categorical comparisons, histograms for distribution of a single variable, scatter plots for relationships between two variables, box plots for distribution and outliers, and heatmaps for correlation matrices. Plotly provides interactive charts suitable for web dashboards. Always label axes, add titles, and choose appropriate color palettes for accessibility."
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules\n---\nA function in Python is defined using the def keyword followed by the function name and parameters. Functions can return values using the return statement. Lambda functions are anonymous single-expression functions defined with the lambda keyword. Python modules are files containing Python code that can be imported using the import statement. Common standard library modules include os, sys, math, datetime, json, and re. The pip package manager is used to install third-party packages from PyPI.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Joins\n---\nA JOIN combines rows from two or more tables based on a related column. INNER JOIN returns only matching rows from both tables. LEFT JOIN returns all rows from the left table and matched rows from the right (NULL if no match). RIGHT JOIN returns all rows from the right table and matched rows from the left. FULL OUTER JOIN returns all rows from both tables, with NULL where there is no match. CROSS JOIN returns the Cartesian product of both tables. Self-joins join a table with itself and require aliases. Always specify join conditions using ON to avoid unintentional Cartesian products. Example: SELECT a.name, b.order_id FROM customers a INNER JOIN orders b ON a.id = b.customer_id.\n\n---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Advanced Queries"
+      }
+    ],
+    "verdict": "partly",
+    "verdict_note": "isnull/fillna/dropna/drop_duplicates/head/shape stated; isna(), ffill, subset and keep are added.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q08",
+    "topic": "Pandas",
+    "question": "How can I detect outliers in a dataset?",
+    "answer": "Outliers can be identified by applying statistical methods such as the IQR (interquartile range) or Z\u2011score. For the IQR method, compute Q1 and Q3 with\u202fdf.quantile(0.25)\u202fand\u202fdf.quantile(0.75), calculate\u202fIQR = Q3\u2011Q1, and flag values below\u202fQ1\u20111.5*IQR\u202for above\u202fQ3+1.5*IQR. For the Z\u2011score method, use\u202fscipy.stats.zscore\u202for\u202f(df - df.mean())/df.std()\u202fand treat points with |z|\u202f>\u202f3 as outliers. Choose the approach that fits your data\u2019s distribution.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Cleaning with Pandas\n---\nData cleaning is the process of detecting and correcting corrupt, inaccurate, or missing records. Common issues include missing values (NaN), duplicate rows, inconsistent formatting, and outliers. Missing values are handled using df.isnull(), df.fillna(), or df.dropna(). Duplicates are removed with df.drop_duplicates(). Data types can be converted using df.astype(). String cleaning operations are accessible via the df['col'].str accessor. Outliers can be detected using IQR (interquartile range) or Z-score methods. Always explore the data first using df.head(), df.shape, and df.value_counts() before cleaning.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Visualization"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library\n---\nPandas is the primary Python library for data manipulation and analysis. The two main data structures are Series (one-dimensional) and DataFrame (two-dimensional tabular data). DataFrames can be created from CSV files using pd.read_csv(), from Excel files using pd.read_excel(), or from dictionaries and lists. Key operations include: selecting columns with df['column'], filtering rows with boolean indexing, grouping data with df.groupby(), merging dataframes with pd.merge() or df.join(), and reshaping with pivot_table(). The df.info() and df.describe() methods provide quick summaries of the dataset structure and statistics.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Cleaning with Pandas"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics\n---\nDescriptive statistics summarize and describe the main features of a dataset. Measures of central tendency include the mean (arithmetic average), median (middle value), and mode (most frequent value). Measures of spread include range, variance, standard deviation, and interquartile range (IQR). A normal distribution is symmetric and bell-shaped, described by its mean and standard deviation. Skewness measures the asymmetry of a distribution. Kurtosis measures the tail heaviness. The coefficient of variation expresses standard deviation as a percentage of the mean and is useful for comparing variability across different units.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Probability and Inferential Statistics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Visualization\n---\nData visualization transforms data into graphical representations to reveal patterns and insights. Matplotlib is the foundational Python plotting library; pyplot provides a MATLAB-like interface. Seaborn builds on Matplotlib and provides a higher-level interface for statistical graphics. Common chart types: line charts for trends over time, bar charts for categorical comparisons, histograms for distribution of a single variable, scatter plots for relationships between two variables, box plots for distribution and outliers, and heatmaps for correlation matrices. Plotly provides interactive charts suitable for web dashboards. Always label axes, add titles, and choose appropriate color palettes for accessibility."
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nMachine learning is a subset of artificial intelligence where systems learn from data to improve performance on a task without being explicitly programmed. Supervised learning uses labeled training data to learn a mapping from inputs to outputs; examples include regression and classification. Unsupervised learning finds patterns in unlabeled data; examples include clustering and dimensionality reduction. The machine learning workflow: define the problem, collect and prepare data, choose and train a model, evaluate performance, tune hyperparameters, and deploy. Overfitting occurs when a model memorizes training data but fails to generalize; it is addressed by regularization, cross-validation, and more training data."
+      }
+    ],
+    "verdict": "partly",
+    "verdict_note": "IQR and Z-score stated; the 1.5*IQR rule, scipy zscore and the |z|>3 threshold are added.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q09",
+    "topic": "Pandas",
+    "question": "How do I group rows and merge two DataFrames in Pandas?",
+    "answer": "Use `df.groupby()` to aggregate rows by one or more columns (e.g., `grouped = df.groupby('col').agg('mean')`).  \nTo combine two DataFrames, apply `pd.merge(df1, df2, on='key_column', how='inner')` or, if they share the index, use `df1.join(df2)`.  \nChoose the appropriate `how` argument (`inner`, `left`, `right`, `outer`) to control which rows are kept.  \nYou can chain these operations, e.g., `merged = pd.merge(df1, df2, on='id').groupby('category').sum()`.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library\n---\nPandas is the primary Python library for data manipulation and analysis. The two main data structures are Series (one-dimensional) and DataFrame (two-dimensional tabular data). DataFrames can be created from CSV files using pd.read_csv(), from Excel files using pd.read_excel(), or from dictionaries and lists. Key operations include: selecting columns with df['column'], filtering rows with boolean indexing, grouping data with df.groupby(), merging dataframes with pd.merge() or df.join(), and reshaping with pivot_table(). The df.info() and df.describe() methods provide quick summaries of the dataset structure and statistics.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Cleaning with Pandas"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Cleaning with Pandas\n---\nData cleaning is the process of detecting and correcting corrupt, inaccurate, or missing records. Common issues include missing values (NaN), duplicate rows, inconsistent formatting, and outliers. Missing values are handled using df.isnull(), df.fillna(), or df.dropna(). Duplicates are removed with df.drop_duplicates(). Data types can be converted using df.astype(). String cleaning operations are accessible via the df['col'].str accessor. Outliers can be detected using IQR (interquartile range) or Z-score methods. Always explore the data first using df.head(), df.shape, and df.value_counts() before cleaning.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Visualization"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules\n---\nA function in Python is defined using the def keyword followed by the function name and parameters. Functions can return values using the return statement. Lambda functions are anonymous single-expression functions defined with the lambda keyword. Python modules are files containing Python code that can be imported using the import statement. Common standard library modules include os, sys, math, datetime, json, and re. The pip package manager is used to install third-party packages from PyPI.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: Google Data Analytics Certificate\nTOPIC: Data Analysis Process\n---\nThe Google Data Analytics framework defines six phases: Ask, Prepare, Process, Analyze, Share, and Act. In the Ask phase, you define the problem and what success looks like. Prepare involves collecting and organizing data, evaluating its credibility using the ROCCC framework (Reliable, Original, Comprehensive, Current, Cited). Process involves cleaning the data for analysis. Analyze means discovering patterns and drawing conclusions. Share involves creating visualizations and presentations. Act means implementing recommendations based on insights. Structured thinking and clear communication are as important as technical skills in data analytics."
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Visualization\n---\nData visualization transforms data into graphical representations to reveal patterns and insights. Matplotlib is the foundational Python plotting library; pyplot provides a MATLAB-like interface. Seaborn builds on Matplotlib and provides a higher-level interface for statistical graphics. Common chart types: line charts for trends over time, bar charts for categorical comparisons, histograms for distribution of a single variable, scatter plots for relationships between two variables, box plots for distribution and outliers, and heatmaps for correlation matrices. Plotly provides interactive charts suitable for web dashboards. Always label axes, add titles, and choose appropriate color palettes for accessibility."
+      }
+    ],
+    "verdict": "partly",
+    "verdict_note": "groupby, pd.merge and join stated; agg(), the how values and chaining are added.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q10",
+    "topic": "SQL",
+    "question": "What is the difference between an INNER JOIN and a LEFT JOIN?",
+    "answer": "An **INNER JOIN** returns only the rows where the join condition matches in both tables. A **LEFT JOIN** returns every row from the left table, and for rows that have no matching row in the right table it fills the right\u2011table columns with\u202fNULL. Thus, INNER JOIN shows only matched records, while LEFT JOIN preserves all left\u2011table records regardless of matches.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Joins\n---\nA JOIN combines rows from two or more tables based on a related column. INNER JOIN returns only matching rows from both tables. LEFT JOIN returns all rows from the left table and matched rows from the right (NULL if no match). RIGHT JOIN returns all rows from the right table and matched rows from the left. FULL OUTER JOIN returns all rows from both tables, with NULL where there is no match. CROSS JOIN returns the Cartesian product of both tables. Self-joins join a table with itself and require aliases. Always specify join conditions using ON to avoid unintentional Cartesian products. Example: SELECT a.name, b.order_id FROM customers a INNER JOIN orders b ON a.id = b.customer_id.\n\n---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Advanced Queries"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Fundamentals\n---\nSQL (Structured Query Language) is the standard language for managing and querying relational databases. The SELECT statement retrieves data: SELECT column1, column2 FROM table_name WHERE condition. The WHERE clause filters rows. ORDER BY sorts results. LIMIT restricts the number of returned rows. INSERT INTO adds new records. UPDATE modifies existing records. DELETE removes records. Aggregate functions include COUNT(), SUM(), AVG(), MIN(), and MAX(). The GROUP BY clause groups rows sharing a value in a specified column, typically used with aggregate functions.\n\n---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Joins"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Advanced Queries\n---\nSubqueries are nested SELECT statements used inside WHERE, FROM, or SELECT clauses. CTEs (Common Table Expressions) are defined using the WITH keyword and improve readability for complex queries. Window functions operate over a set of rows without collapsing them into groups; common window functions include ROW_NUMBER(), RANK(), DENSE_RANK(), LAG(), LEAD(), and SUM() OVER(). Indexes improve query performance on large tables by creating a data structure for faster lookup. EXPLAIN or EXPLAIN ANALYZE shows the query execution plan. Views are virtual tables defined by a stored SELECT query.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Power BI Guides\nTOPIC: DAX Language\n---\nDAX (Data Analysis Expressions) is the formula language used in Power BI, Power Pivot, and Analysis Services. DAX formulas are used to create calculated columns and measures. A measure is a dynamic aggregation computed at query time; a calculated column is computed row-by-row and stored in the model. Common DAX functions: SUM(), AVERAGE(), COUNT(), COUNTROWS(), CALCULATE(), FILTER(), ALL(), RELATED(), IF(), SWITCH(), DATEADD(), TOTALYTD(). The CALCULATE function is the most powerful \u2014 it evaluates an expression in a modified filter context. Example: Sales YTD = TOTALYTD(SUM(Sales[Amount]), Dates[Date]).\n\n---\nSOURCE: Google Data Analytics Certificate\nTOPIC: Data Analysis Process"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: Google Data Analytics Certificate\nTOPIC: Data Analysis Process\n---\nThe Google Data Analytics framework defines six phases: Ask, Prepare, Process, Analyze, Share, and Act. In the Ask phase, you define the problem and what success looks like. Prepare involves collecting and organizing data, evaluating its credibility using the ROCCC framework (Reliable, Original, Comprehensive, Current, Cited). Process involves cleaning the data for analysis. Analyze means discovering patterns and drawing conclusions. Share involves creating visualizations and presentations. Act means implementing recommendations based on insights. Structured thinking and clear communication are as important as technical skills in data analytics."
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "INNER vs LEFT JOIN stated word for word.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q11",
+    "topic": "SQL",
+    "question": "How do I return only the first 10 rows of a sorted query result?",
+    "answer": "Use `ORDER BY` to sort the rows, then add `LIMIT 10` to return only the first ten.  \nExample:  \n\n```sql\nSELECT column1, column2\nFROM table_name\nORDER BY column1 ASC\nLIMIT 10;\n```",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Fundamentals\n---\nSQL (Structured Query Language) is the standard language for managing and querying relational databases. The SELECT statement retrieves data: SELECT column1, column2 FROM table_name WHERE condition. The WHERE clause filters rows. ORDER BY sorts results. LIMIT restricts the number of returned rows. INSERT INTO adds new records. UPDATE modifies existing records. DELETE removes records. Aggregate functions include COUNT(), SUM(), AVG(), MIN(), and MAX(). The GROUP BY clause groups rows sharing a value in a specified column, typically used with aggregate functions.\n\n---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Joins"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Advanced Queries\n---\nSubqueries are nested SELECT statements used inside WHERE, FROM, or SELECT clauses. CTEs (Common Table Expressions) are defined using the WITH keyword and improve readability for complex queries. Window functions operate over a set of rows without collapsing them into groups; common window functions include ROW_NUMBER(), RANK(), DENSE_RANK(), LAG(), LEAD(), and SUM() OVER(). Indexes improve query performance on large tables by creating a data structure for faster lookup. EXPLAIN or EXPLAIN ANALYZE shows the query execution plan. Views are virtual tables defined by a stored SELECT query.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Joins\n---\nA JOIN combines rows from two or more tables based on a related column. INNER JOIN returns only matching rows from both tables. LEFT JOIN returns all rows from the left table and matched rows from the right (NULL if no match). RIGHT JOIN returns all rows from the right table and matched rows from the left. FULL OUTER JOIN returns all rows from both tables, with NULL where there is no match. CROSS JOIN returns the Cartesian product of both tables. Self-joins join a table with itself and require aliases. Always specify join conditions using ON to avoid unintentional Cartesian products. Example: SELECT a.name, b.order_id FROM customers a INNER JOIN orders b ON a.id = b.customer_id.\n\n---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Advanced Queries"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Power BI Guides\nTOPIC: DAX Language\n---\nDAX (Data Analysis Expressions) is the formula language used in Power BI, Power Pivot, and Analysis Services. DAX formulas are used to create calculated columns and measures. A measure is a dynamic aggregation computed at query time; a calculated column is computed row-by-row and stored in the model. Common DAX functions: SUM(), AVERAGE(), COUNT(), COUNTROWS(), CALCULATE(), FILTER(), ALL(), RELATED(), IF(), SWITCH(), DATEADD(), TOTALYTD(). The CALCULATE function is the most powerful \u2014 it evaluates an expression in a modified filter context. Example: Sales YTD = TOTALYTD(SUM(Sales[Amount]), Dates[Date]).\n\n---\nSOURCE: Google Data Analytics Certificate\nTOPIC: Data Analysis Process"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "# DEPI AI Mentor Knowledge Base\n# Digital Egypt Pioneers Initiative \u2014 Ministry of Communications and Information Technology\n# This file contains educational content used by the RAG retrieval pipeline.\n\n---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Basics"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "ORDER BY and LIMIT stated.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q12",
+    "topic": "SQL",
+    "question": "What are window functions and how do they differ from GROUP BY?",
+    "answer": "Window functions compute values over a defined set of rows (a \u201cwindow\u201d) while keeping each original row in the result; they do not collapse rows into a single summary row. Examples include\u202fROW_NUMBER(),\u202fRANK(),\u202fLAG(),\u202fLEAD(), and\u202fSUM()\u202fOVER(). In contrast,\u202fGROUP BY\u202fgroups rows that share the same values in specified columns and returns one aggregated row per group, discarding the individual row details. Thus, window functions provide row\u2011level calculations across partitions, whereas\u202fGROUP BY\u202fproduces aggregated summaries.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Advanced Queries\n---\nSubqueries are nested SELECT statements used inside WHERE, FROM, or SELECT clauses. CTEs (Common Table Expressions) are defined using the WITH keyword and improve readability for complex queries. Window functions operate over a set of rows without collapsing them into groups; common window functions include ROW_NUMBER(), RANK(), DENSE_RANK(), LAG(), LEAD(), and SUM() OVER(). Indexes improve query performance on large tables by creating a data structure for faster lookup. EXPLAIN or EXPLAIN ANALYZE shows the query execution plan. Views are virtual tables defined by a stored SELECT query.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Fundamentals\n---\nSQL (Structured Query Language) is the standard language for managing and querying relational databases. The SELECT statement retrieves data: SELECT column1, column2 FROM table_name WHERE condition. The WHERE clause filters rows. ORDER BY sorts results. LIMIT restricts the number of returned rows. INSERT INTO adds new records. UPDATE modifies existing records. DELETE removes records. Aggregate functions include COUNT(), SUM(), AVG(), MIN(), and MAX(). The GROUP BY clause groups rows sharing a value in a specified column, typically used with aggregate functions.\n\n---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Joins"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Power BI Guides\nTOPIC: DAX Language\n---\nDAX (Data Analysis Expressions) is the formula language used in Power BI, Power Pivot, and Analysis Services. DAX formulas are used to create calculated columns and measures. A measure is a dynamic aggregation computed at query time; a calculated column is computed row-by-row and stored in the model. Common DAX functions: SUM(), AVERAGE(), COUNT(), COUNTROWS(), CALCULATE(), FILTER(), ALL(), RELATED(), IF(), SWITCH(), DATEADD(), TOTALYTD(). The CALCULATE function is the most powerful \u2014 it evaluates an expression in a modified filter context. Example: Sales YTD = TOTALYTD(SUM(Sales[Amount]), Dates[Date]).\n\n---\nSOURCE: Google Data Analytics Certificate\nTOPIC: Data Analysis Process"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Basics\n---\nPython is a high-level, interpreted, general-purpose programming language known for its readability and simplicity. Variables in Python do not require explicit type declarations. Python supports multiple data types including integers, floats, strings, lists, tuples, dictionaries, and sets. Control flow structures include if/elif/else conditionals, for loops, while loops, and try/except blocks for error handling. Functions are defined using the def keyword and can accept positional, keyword, and default arguments. Python uses indentation to define code blocks rather than curly braces.\n\n---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics\n---\nDescriptive statistics summarize and describe the main features of a dataset. Measures of central tendency include the mean (arithmetic average), median (middle value), and mode (most frequent value). Measures of spread include range, variance, standard deviation, and interquartile range (IQR). A normal distribution is symmetric and bell-shaped, described by its mean and standard deviation. Skewness measures the asymmetry of a distribution. Kurtosis measures the tail heaviness. The coefficient of variation expresses standard deviation as a percentage of the mean and is useful for comparing variability across different units.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Probability and Inferential Statistics"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "Window functions not collapsing rows, the function list, and GROUP BY aggregation all stated.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q13",
+    "topic": "SQL",
+    "question": "What is a CTE and why would I use one?",
+    "answer": "A CTE (Common Table Expression) is a temporary result set defined using the\u202fWITH\u202fkeyword in a SQL query. It lets you write a named sub\u2011query that can be referenced later in the same statement. CTEs improve readability and maintainability, especially for complex queries that would otherwise require deeply nested subqueries. They also make it easier to break a query into logical steps or reuse the same intermediate result.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Advanced Queries\n---\nSubqueries are nested SELECT statements used inside WHERE, FROM, or SELECT clauses. CTEs (Common Table Expressions) are defined using the WITH keyword and improve readability for complex queries. Window functions operate over a set of rows without collapsing them into groups; common window functions include ROW_NUMBER(), RANK(), DENSE_RANK(), LAG(), LEAD(), and SUM() OVER(). Indexes improve query performance on large tables by creating a data structure for faster lookup. EXPLAIN or EXPLAIN ANALYZE shows the query execution plan. Views are virtual tables defined by a stored SELECT query.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Fundamentals\n---\nSQL (Structured Query Language) is the standard language for managing and querying relational databases. The SELECT statement retrieves data: SELECT column1, column2 FROM table_name WHERE condition. The WHERE clause filters rows. ORDER BY sorts results. LIMIT restricts the number of returned rows. INSERT INTO adds new records. UPDATE modifies existing records. DELETE removes records. Aggregate functions include COUNT(), SUM(), AVG(), MIN(), and MAX(). The GROUP BY clause groups rows sharing a value in a specified column, typically used with aggregate functions.\n\n---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Joins"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI AI Engineering Track\nTOPIC: Deep Learning and Neural Networks\n---\nDeep learning uses multi-layer neural networks to learn representations from data. A neural network consists of an input layer, one or more hidden layers, and an output layer. Each neuron applies a weighted sum of inputs followed by a non-linear activation function (ReLU, sigmoid, tanh, softmax). Training uses backpropagation to compute gradients and gradient descent (or Adam optimizer) to update weights. TensorFlow and PyTorch are the dominant deep learning frameworks. CNNs (Convolutional Neural Networks) are designed for image data. RNNs and LSTMs handle sequential data. Transformers, based on the self-attention mechanism, are the architecture behind modern LLMs like GPT and BERT."
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Basics\n---\nPython is a high-level, interpreted, general-purpose programming language known for its readability and simplicity. Variables in Python do not require explicit type declarations. Python supports multiple data types including integers, floats, strings, lists, tuples, dictionaries, and sets. Control flow structures include if/elif/else conditionals, for loops, while loops, and try/except blocks for error handling. Functions are defined using the def keyword and can accept positional, keyword, and default arguments. Python uses indentation to define code blocks rather than curly braces.\n\n---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "# DEPI AI Mentor Knowledge Base\n# Digital Egypt Pioneers Initiative \u2014 Ministry of Communications and Information Technology\n# This file contains educational content used by the RAG retrieval pipeline.\n\n---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Basics"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "CTE defined with WITH and improving readability is stated.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q14",
+    "topic": "Statistics",
+    "question": "What is the difference between the mean, the median and the mode?",
+    "answer": "The mean is the arithmetic average of all values in the dataset.  \nThe median is the middle value when the data are ordered from smallest to largest (or the average of the two middle values for an even\u2011sized set).  \nThe mode is the value that occurs most frequently in the dataset.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics\n---\nDescriptive statistics summarize and describe the main features of a dataset. Measures of central tendency include the mean (arithmetic average), median (middle value), and mode (most frequent value). Measures of spread include range, variance, standard deviation, and interquartile range (IQR). A normal distribution is symmetric and bell-shaped, described by its mean and standard deviation. Skewness measures the asymmetry of a distribution. Kurtosis measures the tail heaviness. The coefficient of variation expresses standard deviation as a percentage of the mean and is useful for comparing variability across different units.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Probability and Inferential Statistics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Advanced Queries\n---\nSubqueries are nested SELECT statements used inside WHERE, FROM, or SELECT clauses. CTEs (Common Table Expressions) are defined using the WITH keyword and improve readability for complex queries. Window functions operate over a set of rows without collapsing them into groups; common window functions include ROW_NUMBER(), RANK(), DENSE_RANK(), LAG(), LEAD(), and SUM() OVER(). Indexes improve query performance on large tables by creating a data structure for faster lookup. EXPLAIN or EXPLAIN ANALYZE shows the query execution plan. Views are virtual tables defined by a stored SELECT query.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Power BI Guides\nTOPIC: DAX Language\n---\nDAX (Data Analysis Expressions) is the formula language used in Power BI, Power Pivot, and Analysis Services. DAX formulas are used to create calculated columns and measures. A measure is a dynamic aggregation computed at query time; a calculated column is computed row-by-row and stored in the model. Common DAX functions: SUM(), AVERAGE(), COUNT(), COUNTROWS(), CALCULATE(), FILTER(), ALL(), RELATED(), IF(), SWITCH(), DATEADD(), TOTALYTD(). The CALCULATE function is the most powerful \u2014 it evaluates an expression in a modified filter context. Example: Sales YTD = TOTALYTD(SUM(Sales[Amount]), Dates[Date]).\n\n---\nSOURCE: Google Data Analytics Certificate\nTOPIC: Data Analysis Process"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Fundamentals\n---\nSQL (Structured Query Language) is the standard language for managing and querying relational databases. The SELECT statement retrieves data: SELECT column1, column2 FROM table_name WHERE condition. The WHERE clause filters rows. ORDER BY sorts results. LIMIT restricts the number of returned rows. INSERT INTO adds new records. UPDATE modifies existing records. DELETE removes records. Aggregate functions include COUNT(), SUM(), AVG(), MIN(), and MAX(). The GROUP BY clause groups rows sharing a value in a specified column, typically used with aggregate functions.\n\n---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Joins"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Visualization\n---\nData visualization transforms data into graphical representations to reveal patterns and insights. Matplotlib is the foundational Python plotting library; pyplot provides a MATLAB-like interface. Seaborn builds on Matplotlib and provides a higher-level interface for statistical graphics. Common chart types: line charts for trends over time, bar charts for categorical comparisons, histograms for distribution of a single variable, scatter plots for relationships between two variables, box plots for distribution and outliers, and heatmaps for correlation matrices. Plotly provides interactive charts suitable for web dashboards. Always label axes, add titles, and choose appropriate color palettes for accessibility."
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "Mean, median, mode all defined in the chunk.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q15",
+    "topic": "Statistics",
+    "question": "How do I compare the variability of two datasets measured in different units?",
+    "answer": "Use the **coefficient of variation (CV)**, which expresses the standard deviation as a percentage of the mean. Compute\u202fCV\u202f=\u202f(standard deviation\u202f\u00f7\u202fmean)\u202f\u00d7\u202f100\u202f% for each dataset. Because the CV is unit\u2011less, you can directly compare the relative variability of the two datasets even though they have different measurement units. A higher CV indicates greater relative variability.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics\n---\nDescriptive statistics summarize and describe the main features of a dataset. Measures of central tendency include the mean (arithmetic average), median (middle value), and mode (most frequent value). Measures of spread include range, variance, standard deviation, and interquartile range (IQR). A normal distribution is symmetric and bell-shaped, described by its mean and standard deviation. Skewness measures the asymmetry of a distribution. Kurtosis measures the tail heaviness. The coefficient of variation expresses standard deviation as a percentage of the mean and is useful for comparing variability across different units.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Probability and Inferential Statistics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library\n---\nPandas is the primary Python library for data manipulation and analysis. The two main data structures are Series (one-dimensional) and DataFrame (two-dimensional tabular data). DataFrames can be created from CSV files using pd.read_csv(), from Excel files using pd.read_excel(), or from dictionaries and lists. Key operations include: selecting columns with df['column'], filtering rows with boolean indexing, grouping data with df.groupby(), merging dataframes with pd.merge() or df.join(), and reshaping with pivot_table(). The df.info() and df.describe() methods provide quick summaries of the dataset structure and statistics.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Cleaning with Pandas"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Cleaning with Pandas\n---\nData cleaning is the process of detecting and correcting corrupt, inaccurate, or missing records. Common issues include missing values (NaN), duplicate rows, inconsistent formatting, and outliers. Missing values are handled using df.isnull(), df.fillna(), or df.dropna(). Duplicates are removed with df.drop_duplicates(). Data types can be converted using df.astype(). String cleaning operations are accessible via the df['col'].str accessor. Outliers can be detected using IQR (interquartile range) or Z-score methods. Always explore the data first using df.head(), df.shape, and df.value_counts() before cleaning.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Visualization"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Visualization\n---\nData visualization transforms data into graphical representations to reveal patterns and insights. Matplotlib is the foundational Python plotting library; pyplot provides a MATLAB-like interface. Seaborn builds on Matplotlib and provides a higher-level interface for statistical graphics. Common chart types: line charts for trends over time, bar charts for categorical comparisons, histograms for distribution of a single variable, scatter plots for relationships between two variables, box plots for distribution and outliers, and heatmaps for correlation matrices. Plotly provides interactive charts suitable for web dashboards. Always label axes, add titles, and choose appropriate color palettes for accessibility."
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Power BI Guides\nTOPIC: DAX Language\n---\nDAX (Data Analysis Expressions) is the formula language used in Power BI, Power Pivot, and Analysis Services. DAX formulas are used to create calculated columns and measures. A measure is a dynamic aggregation computed at query time; a calculated column is computed row-by-row and stored in the model. Common DAX functions: SUM(), AVERAGE(), COUNT(), COUNTROWS(), CALCULATE(), FILTER(), ALL(), RELATED(), IF(), SWITCH(), DATEADD(), TOTALYTD(). The CALCULATE function is the most powerful \u2014 it evaluates an expression in a modified filter context. Example: Sales YTD = TOTALYTD(SUM(Sales[Amount]), Dates[Date]).\n\n---\nSOURCE: Google Data Analytics Certificate\nTOPIC: Data Analysis Process"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "Coefficient of variation as standard deviation over mean, for comparing different units, is stated.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q16",
+    "topic": "Statistics",
+    "question": "What is a p-value and when do I reject the null hypothesis?",
+    "answer": "A p\u2011value is the probability of obtaining results at least as extreme as those observed, assuming the null hypothesis (H\u2080) is true. You compare the p\u2011value to a pre\u2011chosen significance level (commonly \u03b1\u202f=\u202f0.05). If the p\u2011value is less than \u03b1, you reject H\u2080; otherwise you fail to reject it. This decision reflects whether the observed data are unlikely under H\u2080.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nProbability is the measure of the likelihood that an event will occur, expressed as a value between 0 and 1. Conditional probability P(A|B) is the probability of A given that B has occurred. Bayes' theorem relates conditional probabilities: P(A|B) = P(B|A) * P(A) / P(B). Hypothesis testing is a statistical procedure to test a claim about a population parameter. The null hypothesis H0 represents the default assumption; the alternative hypothesis H1 is what you want to prove. The p-value is the probability of observing results at least as extreme as the observed data, assuming H0 is true. If p-value < significance level (typically 0.05), reject H0. Type I error is rejecting a true H0; Type II error is failing to reject a false H0."
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Cleaning with Pandas\n---\nData cleaning is the process of detecting and correcting corrupt, inaccurate, or missing records. Common issues include missing values (NaN), duplicate rows, inconsistent formatting, and outliers. Missing values are handled using df.isnull(), df.fillna(), or df.dropna(). Duplicates are removed with df.drop_duplicates(). Data types can be converted using df.astype(). String cleaning operations are accessible via the df['col'].str accessor. Outliers can be detected using IQR (interquartile range) or Z-score methods. Always explore the data first using df.head(), df.shape, and df.value_counts() before cleaning.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Visualization"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics\n---\nDescriptive statistics summarize and describe the main features of a dataset. Measures of central tendency include the mean (arithmetic average), median (middle value), and mode (most frequent value). Measures of spread include range, variance, standard deviation, and interquartile range (IQR). A normal distribution is symmetric and bell-shaped, described by its mean and standard deviation. Skewness measures the asymmetry of a distribution. Kurtosis measures the tail heaviness. The coefficient of variation expresses standard deviation as a percentage of the mean and is useful for comparing variability across different units.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Probability and Inferential Statistics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules\n---\nA function in Python is defined using the def keyword followed by the function name and parameters. Functions can return values using the return statement. Lambda functions are anonymous single-expression functions defined with the lambda keyword. Python modules are files containing Python code that can be imported using the import statement. Common standard library modules include os, sys, math, datetime, json, and re. The pip package manager is used to install third-party packages from PyPI.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Basics\n---\nPython is a high-level, interpreted, general-purpose programming language known for its readability and simplicity. Variables in Python do not require explicit type declarations. Python supports multiple data types including integers, floats, strings, lists, tuples, dictionaries, and sets. Control flow structures include if/elif/else conditionals, for loops, while loops, and try/except blocks for error handling. Functions are defined using the def keyword and can accept positional, keyword, and default arguments. Python uses indentation to define code blocks rather than curly braces.\n\n---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "p-value definition and the 0.05 rejection rule are stated.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q17",
+    "topic": "Statistics",
+    "question": "What is the difference between a Type I error and a Type II error?",
+    "answer": "A **Type\u202fI error** occurs when you reject the null hypothesis\u202f\\(H_0\\) even though it is actually true.  \nA **Type\u202fII error** happens when you fail to reject \\(H_0\\) even though the null hypothesis is false.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nProbability is the measure of the likelihood that an event will occur, expressed as a value between 0 and 1. Conditional probability P(A|B) is the probability of A given that B has occurred. Bayes' theorem relates conditional probabilities: P(A|B) = P(B|A) * P(A) / P(B). Hypothesis testing is a statistical procedure to test a claim about a population parameter. The null hypothesis H0 represents the default assumption; the alternative hypothesis H1 is what you want to prove. The p-value is the probability of observing results at least as extreme as the observed data, assuming H0 is true. If p-value < significance level (typically 0.05), reject H0. Type I error is rejecting a true H0; Type II error is failing to reject a false H0."
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Basics\n---\nPython is a high-level, interpreted, general-purpose programming language known for its readability and simplicity. Variables in Python do not require explicit type declarations. Python supports multiple data types including integers, floats, strings, lists, tuples, dictionaries, and sets. Control flow structures include if/elif/else conditionals, for loops, while loops, and try/except blocks for error handling. Functions are defined using the def keyword and can accept positional, keyword, and default arguments. Python uses indentation to define code blocks rather than curly braces.\n\n---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Advanced Queries\n---\nSubqueries are nested SELECT statements used inside WHERE, FROM, or SELECT clauses. CTEs (Common Table Expressions) are defined using the WITH keyword and improve readability for complex queries. Window functions operate over a set of rows without collapsing them into groups; common window functions include ROW_NUMBER(), RANK(), DENSE_RANK(), LAG(), LEAD(), and SUM() OVER(). Indexes improve query performance on large tables by creating a data structure for faster lookup. EXPLAIN or EXPLAIN ANALYZE shows the query execution plan. Views are virtual tables defined by a stored SELECT query.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Fundamentals\n---\nSQL (Structured Query Language) is the standard language for managing and querying relational databases. The SELECT statement retrieves data: SELECT column1, column2 FROM table_name WHERE condition. The WHERE clause filters rows. ORDER BY sorts results. LIMIT restricts the number of returned rows. INSERT INTO adds new records. UPDATE modifies existing records. DELETE removes records. Aggregate functions include COUNT(), SUM(), AVG(), MIN(), and MAX(). The GROUP BY clause groups rows sharing a value in a specified column, typically used with aggregate functions.\n\n---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Joins"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics\n---\nDescriptive statistics summarize and describe the main features of a dataset. Measures of central tendency include the mean (arithmetic average), median (middle value), and mode (most frequent value). Measures of spread include range, variance, standard deviation, and interquartile range (IQR). A normal distribution is symmetric and bell-shaped, described by its mean and standard deviation. Skewness measures the asymmetry of a distribution. Kurtosis measures the tail heaviness. The coefficient of variation expresses standard deviation as a percentage of the mean and is useful for comparing variability across different units.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Probability and Inferential Statistics"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "Type I and Type II definitions are stated.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q18",
+    "topic": "Power BI",
+    "question": "What are the main components of Power BI and what does the typical workflow look like?",
+    "answer": "The main components of Power\u202fBI are **Power\u202fBI Desktop** (the authoring tool), **Power\u202fBI Service** (the cloud platform), and **Power\u202fBI Mobile** (the mobile app). A typical workflow follows four steps: **Get Data** (connect to sources), **Transform Data** using the Power\u202fQuery Editor, **Model Data** by creating relationships and calculated columns, and **Visualize** by building reports and dashboards.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Power BI Guides\nTOPIC: Power BI Fundamentals\n---\nPower BI is a business analytics service by Microsoft that enables interactive data visualization and business intelligence capabilities. The main components are Power BI Desktop (authoring tool), Power BI Service (cloud platform), and Power BI Mobile. The workflow consists of: Get Data (connect to data sources), Transform Data (using Power Query Editor), Model Data (create relationships and calculated columns), and Visualize (build reports and dashboards). Supported data sources include Excel, CSV, SQL Server, Azure, SharePoint, and hundreds of connectors. Reports contain multiple pages of visualizations; dashboards are single-page views pinned from reports.\n\n---\nSOURCE: DEPI Power BI Guides\nTOPIC: DAX Language"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Power BI Guides\nTOPIC: DAX Language\n---\nDAX (Data Analysis Expressions) is the formula language used in Power BI, Power Pivot, and Analysis Services. DAX formulas are used to create calculated columns and measures. A measure is a dynamic aggregation computed at query time; a calculated column is computed row-by-row and stored in the model. Common DAX functions: SUM(), AVERAGE(), COUNT(), COUNTROWS(), CALCULATE(), FILTER(), ALL(), RELATED(), IF(), SWITCH(), DATEADD(), TOTALYTD(). The CALCULATE function is the most powerful \u2014 it evaluates an expression in a modified filter context. Example: Sales YTD = TOTALYTD(SUM(Sales[Amount]), Dates[Date]).\n\n---\nSOURCE: Google Data Analytics Certificate\nTOPIC: Data Analysis Process"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "A data analyst collects, processes, and interprets data to support business decisions. Core skills: SQL, Excel, Python or R, data visualization tools (Power BI, Tableau), and statistical analysis. Entry-level titles include Junior Data Analyst and Business Intelligence Analyst. Mid-level progression leads to Senior Data Analyst or Analytics Manager. Specializations include marketing analytics, financial analytics, and product analytics. A strong portfolio should demonstrate end-to-end projects: data collection, cleaning, analysis, and visualization with business insights. LinkedIn profile should highlight quantifiable achievements (e.g., \"reduced reporting time by 30%\"). Certifications such as Google Data Analytics, Microsoft PL-300 (Power BI), and IBM Data Analyst are well-recognized."
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: Google Data Analytics Certificate\nTOPIC: Data Analysis Process\n---\nThe Google Data Analytics framework defines six phases: Ask, Prepare, Process, Analyze, Share, and Act. In the Ask phase, you define the problem and what success looks like. Prepare involves collecting and organizing data, evaluating its credibility using the ROCCC framework (Reliable, Original, Comprehensive, Current, Cited). Process involves cleaning the data for analysis. Analyze means discovering patterns and drawing conclusions. Share involves creating visualizations and presentations. Act means implementing recommendations based on insights. Structured thinking and clear communication are as important as technical skills in data analytics."
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Advanced Queries\n---\nSubqueries are nested SELECT statements used inside WHERE, FROM, or SELECT clauses. CTEs (Common Table Expressions) are defined using the WITH keyword and improve readability for complex queries. Window functions operate over a set of rows without collapsing them into groups; common window functions include ROW_NUMBER(), RANK(), DENSE_RANK(), LAG(), LEAD(), and SUM() OVER(). Indexes improve query performance on large tables by creating a data structure for faster lookup. EXPLAIN or EXPLAIN ANALYZE shows the query execution plan. Views are virtual tables defined by a stored SELECT query.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "Components and the four workflow steps are stated.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q19",
+    "topic": "Power BI",
+    "question": "What is the difference between a measure and a calculated column in DAX?",
+    "answer": "A measure is a dynamic aggregation that is evaluated at query time, while a calculated column is computed row\u2011by\u2011row during data refresh and stored in the model. Measures respond to the current filter context, whereas calculated columns become part of the table\u2019s data.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Power BI Guides\nTOPIC: DAX Language\n---\nDAX (Data Analysis Expressions) is the formula language used in Power BI, Power Pivot, and Analysis Services. DAX formulas are used to create calculated columns and measures. A measure is a dynamic aggregation computed at query time; a calculated column is computed row-by-row and stored in the model. Common DAX functions: SUM(), AVERAGE(), COUNT(), COUNTROWS(), CALCULATE(), FILTER(), ALL(), RELATED(), IF(), SWITCH(), DATEADD(), TOTALYTD(). The CALCULATE function is the most powerful \u2014 it evaluates an expression in a modified filter context. Example: Sales YTD = TOTALYTD(SUM(Sales[Amount]), Dates[Date]).\n\n---\nSOURCE: Google Data Analytics Certificate\nTOPIC: Data Analysis Process"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics\n---\nDescriptive statistics summarize and describe the main features of a dataset. Measures of central tendency include the mean (arithmetic average), median (middle value), and mode (most frequent value). Measures of spread include range, variance, standard deviation, and interquartile range (IQR). A normal distribution is symmetric and bell-shaped, described by its mean and standard deviation. Skewness measures the asymmetry of a distribution. Kurtosis measures the tail heaviness. The coefficient of variation expresses standard deviation as a percentage of the mean and is useful for comparing variability across different units.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Probability and Inferential Statistics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Advanced Queries\n---\nSubqueries are nested SELECT statements used inside WHERE, FROM, or SELECT clauses. CTEs (Common Table Expressions) are defined using the WITH keyword and improve readability for complex queries. Window functions operate over a set of rows without collapsing them into groups; common window functions include ROW_NUMBER(), RANK(), DENSE_RANK(), LAG(), LEAD(), and SUM() OVER(). Indexes improve query performance on large tables by creating a data structure for faster lookup. EXPLAIN or EXPLAIN ANALYZE shows the query execution plan. Views are virtual tables defined by a stored SELECT query.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Power BI Guides\nTOPIC: Power BI Fundamentals\n---\nPower BI is a business analytics service by Microsoft that enables interactive data visualization and business intelligence capabilities. The main components are Power BI Desktop (authoring tool), Power BI Service (cloud platform), and Power BI Mobile. The workflow consists of: Get Data (connect to data sources), Transform Data (using Power Query Editor), Model Data (create relationships and calculated columns), and Visualize (build reports and dashboards). Supported data sources include Excel, CSV, SQL Server, Azure, SharePoint, and hundreds of connectors. Reports contain multiple pages of visualizations; dashboards are single-page views pinned from reports.\n\n---\nSOURCE: DEPI Power BI Guides\nTOPIC: DAX Language"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library\n---\nPandas is the primary Python library for data manipulation and analysis. The two main data structures are Series (one-dimensional) and DataFrame (two-dimensional tabular data). DataFrames can be created from CSV files using pd.read_csv(), from Excel files using pd.read_excel(), or from dictionaries and lists. Key operations include: selecting columns with df['column'], filtering rows with boolean indexing, grouping data with df.groupby(), merging dataframes with pd.merge() or df.join(), and reshaping with pivot_table(). The df.info() and df.describe() methods provide quick summaries of the dataset structure and statistics.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Data Cleaning with Pandas"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "Measure computed at query time vs calculated column computed row by row and stored is stated.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "q20",
+    "topic": "Power BI",
+    "question": "What does the CALCULATE function do in DAX?",
+    "answer": "The CALCULATE function evaluates a DAX expression while applying a modified filter context, allowing you to change or add filters for that calculation. It is the most powerful DAX function for controlling how measures are computed.",
+    "retrieved": [
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Power BI Guides\nTOPIC: DAX Language\n---\nDAX (Data Analysis Expressions) is the formula language used in Power BI, Power Pivot, and Analysis Services. DAX formulas are used to create calculated columns and measures. A measure is a dynamic aggregation computed at query time; a calculated column is computed row-by-row and stored in the model. Common DAX functions: SUM(), AVERAGE(), COUNT(), COUNTROWS(), CALCULATE(), FILTER(), ALL(), RELATED(), IF(), SWITCH(), DATEADD(), TOTALYTD(). The CALCULATE function is the most powerful \u2014 it evaluates an expression in a modified filter context. Example: Sales YTD = TOTALYTD(SUM(Sales[Amount]), Dates[Date]).\n\n---\nSOURCE: Google Data Analytics Certificate\nTOPIC: Data Analysis Process"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Power BI Guides\nTOPIC: Power BI Fundamentals\n---\nPower BI is a business analytics service by Microsoft that enables interactive data visualization and business intelligence capabilities. The main components are Power BI Desktop (authoring tool), Power BI Service (cloud platform), and Power BI Mobile. The workflow consists of: Get Data (connect to data sources), Transform Data (using Power Query Editor), Model Data (create relationships and calculated columns), and Visualize (build reports and dashboards). Supported data sources include Excel, CSV, SQL Server, Azure, SharePoint, and hundreds of connectors. Reports contain multiple pages of visualizations; dashboards are single-page views pinned from reports.\n\n---\nSOURCE: DEPI Power BI Guides\nTOPIC: DAX Language"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Advanced Queries\n---\nSubqueries are nested SELECT statements used inside WHERE, FROM, or SELECT clauses. CTEs (Common Table Expressions) are defined using the WITH keyword and improve readability for complex queries. Window functions operate over a set of rows without collapsing them into groups; common window functions include ROW_NUMBER(), RANK(), DENSE_RANK(), LAG(), LEAD(), and SUM() OVER(). Indexes improve query performance on large tables by creating a data structure for faster lookup. EXPLAIN or EXPLAIN ANALYZE shows the query execution plan. Views are virtual tables defined by a stored SELECT query.\n\n---\nSOURCE: DEPI Statistics Notes\nTOPIC: Descriptive Statistics"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI Python Fundamentals\nTOPIC: Python Functions and Modules\n---\nA function in Python is defined using the def keyword followed by the function name and parameters. Functions can return values using the return statement. Lambda functions are anonymous single-expression functions defined with the lambda keyword. Python modules are files containing Python code that can be imported using the import statement. Common standard library modules include os, sys, math, datetime, json, and re. The pip package manager is used to install third-party packages from PyPI.\n\n---\nSOURCE: DEPI Data Analysis Track\nTOPIC: Pandas Library"
+      },
+      {
+        "source": "knowledge_base.txt",
+        "text": "---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Fundamentals\n---\nSQL (Structured Query Language) is the standard language for managing and querying relational databases. The SELECT statement retrieves data: SELECT column1, column2 FROM table_name WHERE condition. The WHERE clause filters rows. ORDER BY sorts results. LIMIT restricts the number of returned rows. INSERT INTO adds new records. UPDATE modifies existing records. DELETE removes records. Aggregate functions include COUNT(), SUM(), AVG(), MIN(), and MAX(). The GROUP BY clause groups rows sharing a value in a specified column, typically used with aggregate functions.\n\n---\nSOURCE: DEPI SQL Notes\nTOPIC: SQL Joins"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "CALCULATE as modified filter context and most powerful function is stated.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  }
+]

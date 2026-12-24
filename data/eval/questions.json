@@ -1,0 +1,102 @@
+[
+  {
+    "id": "q01",
+    "topic": "Python",
+    "question": "How do I define a function in Python and what kinds of arguments can it take?"
+  },
+  {
+    "id": "q02",
+    "topic": "Python",
+    "question": "Which modules come with the Python standard library and how do I install third-party packages?"
+  },
+  {
+    "id": "q03",
+    "topic": "Python",
+    "question": "What is a lambda function and how does it differ from a normal function?"
+  },
+  {
+    "id": "q04",
+    "topic": "Python",
+    "question": "How does Python handle errors, and how are code blocks defined?"
+  },
+  {
+    "id": "q05",
+    "topic": "Pandas",
+    "question": "How do I read a CSV file or an Excel file into a DataFrame?"
+  },
+  {
+    "id": "q06",
+    "topic": "Pandas",
+    "question": "What is the difference between a Series and a DataFrame in Pandas?"
+  },
+  {
+    "id": "q07",
+    "topic": "Pandas",
+    "question": "How do I handle missing values and duplicate rows in a DataFrame?"
+  },
+  {
+    "id": "q08",
+    "topic": "Pandas",
+    "question": "How can I detect outliers in a dataset?"
+  },
+  {
+    "id": "q09",
+    "topic": "Pandas",
+    "question": "How do I group rows and merge two DataFrames in Pandas?"
+  },
+  {
+    "id": "q10",
+    "topic": "SQL",
+    "question": "What is the difference between an INNER JOIN and a LEFT JOIN?"
+  },
+  {
+    "id": "q11",
+    "topic": "SQL",
+    "question": "How do I return only the first 10 rows of a sorted query result?"
+  },
+  {
+    "id": "q12",
+    "topic": "SQL",
+    "question": "What are window functions and how do they differ from GROUP BY?"
+  },
+  {
+    "id": "q13",
+    "topic": "SQL",
+    "question": "What is a CTE and why would I use one?"
+  },
+  {
+    "id": "q14",
+    "topic": "Statistics",
+    "question": "What is the difference between the mean, the median and the mode?"
+  },
+  {
+    "id": "q15",
+    "topic": "Statistics",
+    "question": "How do I compare the variability of two datasets measured in different units?"
+  },
+  {
+    "id": "q16",
+    "topic": "Statistics",
+    "question": "What is a p-value and when do I reject the null hypothesis?"
+  },
+  {
+    "id": "q17",
+    "topic": "Statistics",
+    "question": "What is the difference between a Type I error and a Type II error?"
+  },
+  {
+    "id": "q18",
+    "topic": "Power BI",
+    "question": "What are the main components of Power BI and what does the typical workflow look like?"
+  },
+  {
+    "id": "q19",
+    "topic": "Power BI",
+    "question": "What is the difference between a measure and a calculated column in DAX?"
+  },
+  {
+    "id": "q20",
+    "topic": "Power BI",
+    "question": "What does the CALCULATE function do in DAX?"
+  }
+]
