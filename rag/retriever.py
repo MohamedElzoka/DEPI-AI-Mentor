@@ -33,8 +33,22 @@ DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
 # Singleton embedding model
 # ---------------------------------------------------------------------------
 
-def get_embeddings() -> OpenAIEmbeddings:
-    """Return a shared OpenAI embeddings instance."""
+def get_embeddings():
+    """Return the embeddings model used to build and query the vector store.
+
+    Default is OpenAIEmbeddings. With EMBEDDING_BACKEND=local the chunks are
+    embedded by a sentence-transformers model on this machine, which is what a
+    deployment without an OpenAI key needs (Groq, for example, serves chat
+    completions but has no embeddings endpoint).
+    """
+    if settings.EMBEDDING_BACKEND.lower() == "local":
+        from langchain_community.embeddings import HuggingFaceEmbeddings
+
+        return HuggingFaceEmbeddings(
+            model_name=settings.LOCAL_EMBEDDING_MODEL,
+            encode_kwargs={"normalize_embeddings": True},
+        )
+
     return OpenAIEmbeddings(
         model=settings.EMBEDDING_MODEL,
         openai_api_key=settings.OPENAI_API_KEY,
