@@ -4,6 +4,7 @@ Stores student profiles, learning paths, assignments, grades, and long-term memo
 """
 
 from datetime import datetime
+from pathlib import Path
 from typing import Optional
 
 from sqlalchemy import (
@@ -26,7 +27,15 @@ from config import settings
 # Base and engine
 # ---------------------------------------------------------------------------
 
-engine = create_engine(settings.DATABASE_URL, echo=False)
+if settings.DATABASE_URL.startswith("sqlite"):
+    # SQLite needs its directory to exist and allows FastAPI's worker threads
+    # to share the connection.
+    Path(settings.DATABASE_URL.split("///", 1)[-1]).parent.mkdir(parents=True, exist_ok=True)
+    engine = create_engine(
+        settings.DATABASE_URL, echo=False, connect_args={"check_same_thread": False}
+    )
+else:
+    engine = create_engine(settings.DATABASE_URL, echo=False)
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 
 

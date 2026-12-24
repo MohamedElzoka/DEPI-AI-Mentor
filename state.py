@@ -47,3 +47,8 @@ class AgentState(TypedDict, total=False):
     next_agent: str  # which agent the supervisor routes to next
     action_required: str  # human_review | continue | extend_week | complete
     error: Optional[str]
+
+    # Per-turn bookkeeping (reset by the supervisor at the start of each turn)
+    last_agent: Optional[str]  # the agent that just ran
+    turn_complete: bool  # True when the agent replied and waits for the student
+    step_count: int  # agents run so far in this turn

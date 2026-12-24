@@ -165,10 +165,12 @@ Be strict and accurate. A student who cannot answer basic questions should score
                 "I will now generate your personalized learning path."
             )
         else:
-            # Ask the next question
+            # Ask the next question and end the turn: the student has to answer
+            # before the next question can be asked.
             next_q = self.get_next_question(state)
             reply = next_q
-            state["next_agent"] = "assessment"  # Stay in assessment loop
+            state["next_agent"] = "assessment"  # next turn continues the assessment
+            state["turn_complete"] = True
 
         messages.append({"role": "assistant", "content": reply})
         state["messages"] = messages

@@ -8,6 +8,26 @@ It leverages modern LLM capabilities, Retrieval-Augmented Generation (RAG), and 
 
 ---
 
+## Why the first message used to crash
+
+The graph always started at the assessment agent, and every agent sent control back
+through the router on `next_agent`. So any agent that wanted its own turn again, like
+evaluation with nothing submitted or assessment between two questions, got called again
+immediately. The first chat message ran the whole pipeline in one go and ended in
+`GraphRecursionError`.
+
+Now a turn starts at the supervisor, runs the agent it names, and stops as soon as that
+agent has something to say to the student. `run_turn()` resets the counters at the start
+of every turn, and a turn is capped at eight agents, so a routing mistake ends the turn
+instead of looping. Assessment also asks one question at a time now.
+
+Two other things came out of testing it on a clean machine: the default database is
+SQLite, so a clone runs without a Postgres server, and the langchain imports were updated
+because `langchain.text_splitter` and `langchain.tools` no longer exist in langchain 1.x.
+`pytest -q` runs the tests in `tests/` with the model stubbed, so they need no API key.
+
+---
+
 ## Project Architecture
 
 The system is built using a modular, multi-agent architecture coordinated by a central supervisor agent.
@@ -317,6 +337,28 @@ Uses PostgreSQL for:
 * Persistent storage
 
 ---
+
+## What runs out of the box
+
+| Piece | Needs |
+| --- | --- |
+| API + agent graph | `OPENAI_API_KEY` (all eight agents call the model) |
+| Database | nothing: SQLite by default, set `DATABASE_URL` for PostgreSQL |
+| RAG retrieval | `OPENAI_API_KEY` (embeddings), plus `python scripts/build_rag.py` once |
+| Streamlit UI | the API running on port 8000 |
+| `tests/` | nothing: the LLM and the retriever are stubbed |
+
+Without a key the API starts and `/` answers, but every chat turn fails inside
+the first agent. Put the key in `.env` before using the app.
+
+## Turn model
+
+One `POST /chat` is one turn. The graph starts at the supervisor, runs the agent
+named in `next_agent`, and ends the turn when that agent has a reply for the
+student (assessment questions, interview questions, an assignment waiting for a
+submission). `run_turn()` in `agents/supervisor.py` is the only entry point; a
+turn is capped at `MAX_STEPS_PER_TURN` agents so a routing mistake ends the turn
+instead of raising `GraphRecursionError`.
 
 ## Setup Instructions
 

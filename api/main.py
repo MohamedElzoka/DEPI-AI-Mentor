@@ -17,7 +17,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
 
-from agents.supervisor import mentor_graph
+from agents.supervisor import run_turn
 from config import settings
 from database import (
     Assignment,
@@ -191,7 +191,7 @@ def chat(payload: ChatMessage, db: Session = Depends(get_db)):
     state["messages"] = messages
 
     # Run the graph (single step — one agent handles the current turn)
-    updated_state = mentor_graph.invoke(state)
+    updated_state = run_turn(state)
 
     # Extract the latest assistant reply
     updated_messages = updated_state.get("messages", [])
@@ -234,7 +234,7 @@ def submit_assignment(payload: SubmitAssignment, db: Session = Depends(get_db)):
     messages.append({"role": "user", "content": f"[SUBMISSION]\n{payload.submission}"})
     state["messages"] = messages
 
-    updated_state = mentor_graph.invoke(state)
+    updated_state = run_turn(state)
 
     eval_result = updated_state.get("evaluation_result", {})
     latest_reply = next(

@@ -13,7 +13,7 @@ from contextlib import redirect_stdout
 from datetime import date, timedelta
 from typing import Any, Dict, List, Optional
 
-from langchain.tools import tool
+from langchain_core.tools import tool
 
 
 # ---------------------------------------------------------------------------

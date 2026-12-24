@@ -15,9 +15,9 @@ class Settings:
     EMBEDDING_MODEL: str = os.getenv("EMBEDDING_MODEL", "text-embedding-3-small")
 
     # Database
-    DATABASE_URL: str = os.getenv(
-        "DATABASE_URL", "postgresql://postgres:password@localhost:5432/depi_mentor"
-    )
+    # PostgreSQL in production; SQLite by default so a fresh clone runs without
+    # a database server. Override with DATABASE_URL.
+    DATABASE_URL: str = os.getenv("DATABASE_URL", "sqlite:///./data/depi_mentor.db")
 
     # ChromaDB
     CHROMA_PERSIST_DIR: str = os.getenv("CHROMA_PERSIST_DIR", "./data/chroma_db")
